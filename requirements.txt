@@ -1,0 +1,8 @@
+dagster==1.13.35
+dagster-webserver==1.13.35
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+matplotlib==3.10.0
+joblib==1.6.0
+pyyaml

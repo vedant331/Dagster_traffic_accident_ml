@@ -1,0 +1,7 @@
+repeat,strategy,assets_run,total_seconds,run_id
+1,full,14,183.39,b1a69440-45fb-434c-8e64-75112e1327fa
+1,selective,4,91.41,526f2f0b-87f1-43f7-a371-d4543f2c349b
+2,selective,4,79.49,85ae3579-619a-4bd8-bf92-44897b34fe87
+2,full,14,183.76,c0a1e821-8907-4def-8df6-231cc29a8052
+3,full,14,178.3,85a2191c-f7d1-4901-99d8-d17ae503509c
+3,selective,4,79.52,5d4989d1-00ce-4223-8b62-f06014071c3a

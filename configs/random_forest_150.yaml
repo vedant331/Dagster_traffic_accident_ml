@@ -1,0 +1,4 @@
+ops:
+  random_forest_model:
+    config:
+      n_estimators: 150

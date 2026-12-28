@@ -1,0 +1,13 @@
+{
+  "best_model": "random_forest",
+  "best_model_file": "outputs/models/random_forest.joblib",
+  "metrics": {
+    "accuracy": 0.6344283837056505,
+    "macro_precision": 0.3255303099560435,
+    "macro_recall": 0.39468399026745626,
+    "macro_f1": 0.3300203969873102,
+    "severe_recall": 0.3556740289413557,
+    "fatal_recall": 0.14285714285714285
+  },
+  "baseline_macro_f1": 0.21256592682122843
+}

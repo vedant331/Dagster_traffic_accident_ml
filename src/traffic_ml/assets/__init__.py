@@ -1,0 +1,1 @@
+"""Traffic accident severity pipeline."""
